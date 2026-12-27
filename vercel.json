@@ -1,0 +1,7 @@
+{
+  "buildCommand": "mkdir -p dist && cp TracePilot.html dist/index.html",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/TracePilot.html", "destination": "/index.html" }
+  ]
+}
